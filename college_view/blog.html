@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,600;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="../images/lg.jpeg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a> </li>
+                    <li><a href="about.html">ABOUT</a> </li>
+                    <li><a href="course.html">COURSE</a> </li>
+                    <li><a href="blog.html">BLOG</a> </li>
+                    <li><a href="contact.html">CONTACT</a> </li>
+                    <li><a href="http://localhost:8080/" target="_blank">Open Result System</a>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Our Certificate & Online Programs</h1>
+    </section>
+
+<!-- -----blog page content-------- -->
+ 
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="../images/certificate.jpg">
+                 <h2>Our Certificate & Online Programs</h2>
+                  <p>At Kanpur Institute of Technology, we offer a wide range of certificate and online programs designed to equip students and professionals with the latest skills required in today’s competitive world. Our programs are flexible, industry-oriented, and accessible from anywhere, ensuring that learning never stops.
+
+                  </p>
+                  <br>
+                  <p>From short-term certifications in emerging technologies to professional development courses in management, design, and digital skills, our curriculum is crafted by industry experts to meet global standards. Each program combines theoretical knowledge with practical applications, helping learners gain hands-on experience and confidence in their field.</p>
+                  <br>
+                  <p>Whether you are a student seeking additional skills, a working professional aiming for career growth, or an entrepreneur looking to enhance your business expertise, our certificate and online programs are tailored to suit your needs and schedule. With expert faculty, interactive learning modules, and career support, KIT ensures that every learner is prepared for success in their chosen domain.</p>
+
+                  <div class="comment-box">
+                    <h3>Leave a comment </h3>
+                    <form  class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                        <input type="email" placeholder="Enter Email">
+                        <textarea  rows="5" placeholder="Your comment"></textarea>
+                        <button type="submit" class="hero-btn red-btn">Post comment</button>
+                    </form>
+                  </div>
+            </div>
+            <div class="blog-right"> 
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business Analytics</span>
+                    <span> </span>
+                </div>
+                <div>
+                    <span>Business Analytics</span>
+                    <span> </span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span> </span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span> </span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span> </span>
+                </div>
+                <div>
+                    <span>Information Technology</span>
+                    <span> </span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+     
+    
+<!-- ------Footer----- -->
+
+<section class="footer">
+    <h4>Blogs</h4>
+    <p>Our blog section is a space where knowledge meets inspiration. At Kanpur Institute of Technology, we believe learning goes beyond classrooms — and our blogs are a reflection <br>of that belief.
+From cutting-edge technology trends and career tips to student success stories and campus updates, our blogs are designed to keep you<br> informed, motivated, and connected with the world of education and innovation.</p>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-linkedin"></i>
+         <i class="fa fa-instagram"></i>
+    </div>
+    <p>Made with <i class="fa fa-heart"></i> by Mohammad Aadil </p>
+
+</section>
+
+    <!-- javascript for toggle menu -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

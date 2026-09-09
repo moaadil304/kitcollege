@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,600;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="../images/lg.jpeg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a> </li>
+                    <li><a href="about.html">ABOUT</a> </li>
+                    <li><a href="course.html">COURSE</a> </li>
+                    <li><a href="blog.html">BLOG</a> </li>
+                    <li><a href="contact.html">CONTACT</a> </li>
+                    <li><a href="http://localhost:8080/" target="_blank">Open Result System</a>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>About Us</h1>
+    </section>
+
+    <!-- -----about us content-------- -->
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>We are the Largest University</h1>
+                <p> Since its inception in 2004, Kanpur Institute of Technology has been successfully shouldering the
+                    monumental responsibility of producing capable technocrats and managers. Run by a team of visionary
+                    and motivated IIT alumni, KIT is counted among the top rated technical institutes of North India.
+                    Kanpur Institute of Technology runs B.Tech, B.Pharma, MBA, MCA and M.Tech courses. The institute is
+                    affiliated to Dr. A.P.J. Abdul Kalam Technical University, Lucknow (formerly U.P.T.U., Lucknow) with
+                    College Code 165. The courses are approved by the All India Council for Technical Education (AICTE)
+                    and Pharmacy Council of India (PCI). The institute is ISO 9001:2008 certified for it’s up to the
+                    mark quality systems and best practices in technical and professional education. The institute is
+                    very easily accessible; it is located in Rooma, on Kanpur – Allahabad Highway, 6 Kilometers away
+                    from Ramadevi roundover.</p>
+                <a href="" class="hero-btn red-btn">Explore now</a>
+            </div>
+            <div class="about-col">
+                <img src="../images/about.jpg">
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- ------Footer----- -->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Vision: "To transform ignited minds into globally competitive technocrats and managers, enriched with skills,
+            social awareness, and human values."<br>
+
+            Mission: Equipping students with the right mindset, skills, and knowledge for impactful careers and
+            responsible societal contributions </p>
+
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-linkedin"></i>
+            <i class="fa fa-instagram"></i>
+        </div>
+        <p>Made with <i class="fa fa-heart"></i> by Mohammad Aadil</p>
+
+    </section>
+
+    <!-- javascript for toggle menu -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

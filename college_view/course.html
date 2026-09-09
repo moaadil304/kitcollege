@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,600;0,700;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="../images/lg.jpeg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a> </li>
+                    <li><a href="about.html">ABOUT</a> </li>
+                    <li><a href="course.html">COURSE</a> </li>
+                    <li><a href="blog.html">BLOG</a> </li>
+                    <li><a href="contact.html">CONTACT</a> </li>
+                    <li><a href="http://localhost:8080/" target="_blank">Open Result System</a>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Our Course</h1>
+    </section>
+
+<!-- -----course-------- -->
+<section class="course">
+        <h1>Course we offer</h1>
+        <p>The institute offers several technical, management, pharmacy, fashion designing and fine arts courses at
+            graduation, post-graduation and diploma levels. We are proud to be awarded “Top Private Engineering College
+            in Uttar Pradesh” by Honorable Vice President of India, Shri Venkaiah Naidu. We have a sprawling campus
+            which spreads over 25 acres lodged with all modern amenities and necessary infrastructure.</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>UG Courses</h3>
+                <p>
+                    1. Bachelor of Technology (B.Tech)
+                    Computer Science & Engineering (CSE)
+                    CSE (Artificial Intelligence & Machine Learning)
+                    Electronics & Communication Engineering (ECE)
+                    Electrical & Electronics Engineering (EE)
+                    Mechanical Engineering (ME)
+                    Information Technology (IT)
+                    Biotechnology
+                    2. Bachelor of Computer Applications (BCA)
+                    3. Bachelor of Business Administration (BBA)
+                    4. Diploma in Engineering (Polytechnic)
+                    Electrical
+                    Electronics & Communication
+                    Mechanical
+                    Civil Engineering
+                    5. Bachelor of Fine Arts (BFA)
+                    6. Bachelor of Fashion and Apparel Design (BFAD)
+                    7. B.Sc. degrees
+                </p>
+            </div>
+            <div class="course-col">
+                <h3>PG Courses</h3>
+                <p>
+                    1. Master of Technology (M.Tech)
+                    Computer Science & Engineering
+                    Mechanical Engineering
+                    Electronics & Communication Engineering
+                    2. Master of Business Administration (MBA)
+                    General MBA
+                    MBA in Information Technology
+                    3. Master of Computer Applications (MCA)
+                    MCA (general)
+                </p>
+            </div>
+            <div class="course-col">
+                <h3>Pharmacy</h3>
+                <p>
+                   Diploma in Pharmacy (D.Pharm)
+                    Duration: 2 years
+                    Bachelor of Pharmacy (B.Pharm)
+                    Duration: 4 years
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- -------Facilities----- -->
+
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>The campus includes three main blocks (KIT main block, KIHE, pharmacy block), along with classrooms, faculty offices, seminar halls, lecture theatres, and administrative spaces .</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="../images/library.png">
+                <h3>World class Library</h3>
+                <p>The library features seating for over 400, with nearly 55,865 books, journals, CDs/DVDs, and e-resources. The computer center includes 16 A/C labs, about 900 systems, printers, and network infrastructure.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="../images/basketball.png">
+                <h3>Largest Playground</h3>
+                <p>KIT promotes a healthy lifestyle with outdoor sports fields (cricket, football, volleyball), indoor facilities (table tennis, chess, badminton), and a gym.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="../images/cafeteria.png">
+                <h3>Tasty and Healthy Food</h3>
+                <p>Meals are prepared and served in a sanitary environment, with the faculty also frequenting the canteen—a strong indicator of its quality.</p>
+            </div>
+        </div>
+
+    </section>
+ 
+
+     
+    
+<!-- ------Footer----- -->
+
+<section class="footer">
+    <h4>About US</h4>
+    <p>Vision: "To transform ignited minds into globally competitive technocrats and managers, enriched with skills,
+            social awareness, and human values."<br>
+
+            Mission: Equipping students with the right mindset, skills, and knowledge for impactful careers and
+            responsible societal contributions </p>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-linkedin"></i>
+         <i class="fa fa-instagram"></i>
+    </div>
+    <p>Made with <i class="fa fa-heart"></i> by Mohammad Aadil </p>
+
+</section>
+
+    <!-- javascript for toggle menu -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>
